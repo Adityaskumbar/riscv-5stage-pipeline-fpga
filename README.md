@@ -9,7 +9,7 @@
 
 A 32-bit **RV32I 5-stage pipelined RISC-V core** and an **Ambit-style in-memory (PIM) accelerator**, connected by an **AXI4-Lite** bus and implemented on the **Digilent Nexys A7-100T** (Artix-7 XC7A100T) at **100 MHz**. Software on the core drives the in-memory array through memory-mapped registers, and the board measures CPU-loop cycles against PIM cycles.
 
-**Team ECE_47 | REVA University | Guide: Dr. Dilna U**
+
 
 ---
 
