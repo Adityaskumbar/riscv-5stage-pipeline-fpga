@@ -11,13 +11,6 @@ A 32-bit **RV32I 5-stage pipelined RISC-V core** and an **Ambit-style in-memory 
 
 **Team ECE_47 | REVA University | Guide: Dr. Dilna U**
 
-| Roll No. | Name |
-|----------|------|
-| R23EN001 | A M Preksha |
-| R23EN013 | Aditya S K |
-| R23EN147 | Shrisai Aski |
-| R23EN148 | Shrishail G Biradar |
-
 ---
 
 ## Overview
